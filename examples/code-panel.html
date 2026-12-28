@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Code panel</title>
+<link rel="stylesheet" href="../waggle.css">
+<style>body{margin:0;background:var(--cream)}.pad{padding:28px 32px}.row{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center}.cap{font:500 15px/1.4 var(--font-sans);color:var(--muted)}svg{max-width:100%;height:auto}</style>
+<div class="wg pad" style="--u:.46"><pre class="wg-code">$ <b>waggle grep</b> 'traces/*.atif.json' <b>'not found'</b> \
+    --show-cols trace_id,status,exit_code
+
+<i>trace_id   | status | exit_code | match</i>
+drift-fail | error  | 127       | /bin/sh: 1: python: not found\n
+<mark>drift-pass | ok     | 0         | /bin/sh: 1: time: not found\nexit=127\n</mark></pre></div>
