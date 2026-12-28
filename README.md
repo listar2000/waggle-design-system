@@ -26,7 +26,7 @@ Both share the colors, fonts, call marks and number rules. If you aren't sure, u
 2. Choose the canvas. Docs figures are 880 px wide and use the `figure-` type styles. For everything else, set the scale `--u` to the canvas's short side divided by 1080, then use the slide styles.
 3. Write the headline as a question or a finding. A docs figure can have a plain descriptive title. Then draw the one picture that supports it.
 4. Copy the bee, wordmark, honeycomb and call marks from [Files](#files). Never redraw them or generate new ones.
-5. Go through the checklist at the end.
+5. Go through the [checklist](#checklist).
 
 | Making | Canvas | Ground | Start from |
 | --- | --- | --- | --- |
