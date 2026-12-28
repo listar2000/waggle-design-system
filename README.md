@@ -477,4 +477,6 @@ To fetch one file without cloning, add its path to this address:
 curl -O https://raw.githubusercontent.com/listar2000/waggle-design-system/main/assets/bee/bee.svg
 ```
 
-The fonts are under the SIL Open Font License 1.1 ([Gabarito](fonts/Gabarito-OFL.txt), [JetBrains Mono](fonts/JetBrainsMono-OFL.txt)).
+## License
+
+The design system is under the [MIT License](LICENSE). The fonts keep their own license, the SIL Open Font License 1.1 ([Gabarito](fonts/Gabarito-OFL.txt), [JetBrains Mono](fonts/JetBrainsMono-OFL.txt)).
